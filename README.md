@@ -364,9 +364,9 @@ B.E. Computer Science and Engineering
 
 Mount Zion College of Engineering and Technology
 
-GitHub: https://github.com/santhoshh-maax
+GitHub: https://github.com/Santhosh-PS22
 
-👉 **[Sponsor me on GitHub](https://github.com/sponsors/santhoshh-maax)**
+👉 **[Sponsor me on GitHub](https://github.com/sponsors/Santhosh-PS22)**
 
 ---
 
